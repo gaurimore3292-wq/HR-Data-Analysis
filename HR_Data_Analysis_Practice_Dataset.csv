@@ -1,0 +1,501 @@
+EmployeeID,Age,Gender,Department,JobRole,Education,MonthlyIncome_INR,JobSatisfaction,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,DistanceFromHome_km,OverTime,BusinessTravel,TrainingTimesLastYear,PerformanceRating,HireDate,Attrition
+EMP1001,53,Female,Finance,Financial Analyst,High School,53589,3,4,18,2,5,No,Travel_Frequently,5,4,18-07-2008,No
+EMP1002,50,Female,Research & Development,Laboratory Technician,High School,84777,2,3,13,0,12,No,Travel_Rarely,5,4,15-09-2013,No
+EMP1003,43,Female,IT,Data Analyst,High School,37998,4,2,24,6,16,No,Travel_Rarely,2,3,25-10-2002,Yes
+EMP1004,56,Male,Human Resources,HR Specialist,Bachelor's,50105,3,2,20,7,27,Yes,Travel_Rarely,6,3,01-09-2006,Yes
+EMP1005,26,Male,Sales,Sales Executive,High School,73057,2,3,0,0,27,Yes,Travel_Frequently,0,3,01-12-2025,No
+EMP1006,57,Female,IT,IT Support,Master's,116002,1,4,9,7,1,No,Travel_Rarely,6,3,04-02-2017,No
+EMP1007,55,Female,Finance,Finance Manager,Master's,49096,3,3,7,7,22,Yes,Travel_Rarely,5,4,17-11-2019,No
+EMP1008,41,Male,Finance,Finance Manager,Master's,76254,2,1,13,5,9,Yes,Travel_Rarely,1,3,25-12-2012,No
+EMP1009,50,Female,Sales,Sales Executive,Bachelor's,36381,1,2,6,5,6,Yes,Travel_Rarely,4,3,09-09-2020,No
+EMP1010,41,Male,Research & Development,Laboratory Technician,Doctorate,37533,3,3,22,7,17,No,Travel_Rarely,2,3,01-07-2004,No
+EMP1011,31,Male,Research & Development,Research Director,High School,52946,1,2,3,1,2,Yes,Travel_Rarely,5,3,26-07-2023,No
+EMP1012,52,Female,IT,Software Engineer,Bachelor's,110232,1,4,13,9,11,No,Travel_Rarely,1,3,30-06-2013,No
+EMP1013,30,Female,Human Resources,HR Specialist,Bachelor's,63231,1,3,1,0,17,No,Travel_Rarely,1,3,17-02-2025,No
+EMP1014,33,Female,Finance,Financial Analyst,Master's,65270,2,1,13,6,9,No,Non-Travel,2,4,09-03-2013,No
+EMP1015,41,Male,Research & Development,Research Scientist,Bachelor's,48383,1,3,20,10,18,No,Travel_Frequently,1,4,24-04-2006,No
+EMP1016,54,Female,Sales,Manager,Master's,33498,1,1,20,7,14,No,Travel_Rarely,2,3,12-04-2006,No
+EMP1017,36,Female,Research & Development,Research Scientist,High School,47599,2,2,6,6,24,No,Travel_Rarely,4,3,02-03-2020,No
+EMP1018,40,Female,Sales,Manager,Doctorate,34161,1,2,1,0,6,No,Travel_Frequently,4,3,15-09-2025,Yes
+EMP1019,22,Female,Finance,Finance Manager,Bachelor's,44721,1,4,2,1,2,No,Travel_Rarely,3,3,30-06-2024,No
+EMP1020,25,Male,Human Resources,Recruiter,Bachelor's,63126,2,4,3,3,16,Yes,Travel_Rarely,1,3,14-10-2023,No
+EMP1021,23,Female,Finance,Finance Manager,Doctorate,41023,1,2,4,3,8,No,Travel_Rarely,1,4,10-03-2022,Yes
+EMP1022,23,Male,Research & Development,Research Scientist,Bachelor's,33079,4,3,3,3,22,Yes,Travel_Frequently,6,3,16-06-2023,No
+EMP1023,55,Male,IT,IT Support,Bachelor's,81098,2,3,14,5,3,No,Travel_Rarely,1,3,06-04-2012,No
+EMP1024,54,Male,IT,Data Analyst,Bachelor's,59360,4,3,25,7,18,No,Travel_Rarely,0,3,05-05-2001,No
+EMP1025,53,Female,Finance,Financial Analyst,High School,62921,4,3,20,4,30,Yes,Non-Travel,3,3,19-08-2006,Yes
+EMP1026,23,Male,Sales,Sales Executive,Bachelor's,33387,4,4,2,2,3,No,Travel_Rarely,0,3,02-10-2024,No
+EMP1027,24,Male,Research & Development,Research Scientist,Bachelor's,43648,3,4,0,0,10,Yes,Travel_Rarely,2,3,01-12-2025,No
+EMP1028,32,Female,Sales,Sales Executive,High School,51464,2,4,1,0,26,No,Travel_Rarely,5,3,06-08-2025,No
+EMP1029,43,Male,Sales,Sales Executive,Master's,66401,3,1,11,2,17,No,Travel_Rarely,1,3,16-10-2015,No
+EMP1030,34,Male,Human Resources,HR Specialist,Bachelor's,48375,1,2,8,0,6,Yes,Travel_Frequently,4,3,04-08-2018,No
+EMP1031,40,Female,Finance,Accountant,Bachelor's,68836,4,2,0,0,7,Yes,Travel_Rarely,3,3,27-12-2025,No
+EMP1032,27,Male,IT,Data Analyst,Bachelor's,79359,2,3,1,1,23,No,Travel_Rarely,2,3,18-08-2025,No
+EMP1033,50,Female,Research & Development,Research Scientist,Bachelor's,47475,1,3,18,2,26,No,Travel_Frequently,4,3,01-12-2007,Yes
+EMP1034,33,Male,Research & Development,Research Director,Bachelor's,48176,1,3,11,3,11,No,Travel_Rarely,4,3,09-06-2015,No
+EMP1035,23,Non-binary,Research & Development,Research Scientist,Master's,57672,1,2,0,0,15,No,Travel_Frequently,2,4,11-01-2026,No
+EMP1036,50,Female,Sales,Sales Executive,Master's,26922,1,2,13,9,24,No,Travel_Frequently,1,3,31-03-2013,No
+EMP1037,57,Male,Sales,Sales Executive,Bachelor's,66123,3,2,2,1,6,Yes,Travel_Frequently,6,3,05-11-2024,Yes
+EMP1038,21,Female,Research & Development,Research Scientist,Bachelor's,69935,1,4,2,0,7,No,Travel_Rarely,1,3,20-05-2024,No
+EMP1039,38,Male,Sales,Sales Representative,Bachelor's,43367,4,2,16,0,24,No,Travel_Rarely,6,3,26-06-2010,No
+EMP1040,54,Male,Human Resources,Recruiter,Bachelor's,46180,2,1,22,2,6,Yes,Travel_Rarely,3,3,14-09-2004,Yes
+EMP1041,49,Female,Research & Development,Research Director,Bachelor's,51365,3,4,15,10,24,No,Travel_Rarely,6,3,09-05-2011,No
+EMP1042,55,Female,Finance,Accountant,Bachelor's,76290,2,1,16,6,15,Yes,Travel_Rarely,2,3,19-10-2010,No
+EMP1043,37,Female,Human Resources,HR Specialist,Bachelor's,67024,1,3,17,10,30,No,Travel_Rarely,3,3,16-03-2009,No
+EMP1044,35,Female,Research & Development,Research Director,Bachelor's,37063,1,4,10,2,1,No,Travel_Frequently,4,3,29-01-2016,No
+EMP1045,49,Female,Finance,Financial Analyst,Bachelor's,60105,3,2,11,3,29,No,Non-Travel,2,3,22-10-2015,No
+EMP1046,27,Female,Finance,Accountant,Bachelor's,32936,3,2,6,1,7,No,Travel_Rarely,1,4,01-06-2020,No
+EMP1047,30,Female,Research & Development,Laboratory Technician,High School,59396,2,2,7,3,2,No,Travel_Rarely,3,3,29-03-2019,No
+EMP1048,45,Female,Research & Development,Research Director,High School,46139,2,1,21,6,22,Yes,Travel_Rarely,4,3,04-11-2005,No
+EMP1049,47,Male,Human Resources,HR Specialist,Master's,44133,4,1,13,8,16,Yes,Non-Travel,1,3,05-07-2013,No
+EMP1050,25,Male,Sales,Sales Representative,Bachelor's,52392,4,1,6,2,26,No,Travel_Rarely,5,3,20-08-2020,No
+EMP1051,41,Male,Sales,Sales Representative,Bachelor's,44423,2,2,1,1,4,No,Travel_Frequently,4,3,07-11-2025,No
+EMP1052,35,Female,Sales,Sales Representative,Bachelor's,48644,1,3,0,0,3,No,Travel_Rarely,1,3,01-02-2026,No
+EMP1053,41,Male,Finance,Finance Manager,Master's,84004,2,1,2,1,18,No,Non-Travel,6,3,12-06-2024,No
+EMP1054,59,Male,Human Resources,Recruiter,Bachelor's,69756,3,4,14,3,27,Yes,Non-Travel,0,3,24-02-2012,No
+EMP1055,24,Female,Human Resources,HR Manager,Master's,26316,3,3,4,4,13,Yes,Travel_Rarely,4,3,22-04-2022,No
+EMP1056,60,Female,Finance,Accountant,Master's,57692,1,1,5,2,24,Yes,Travel_Rarely,3,3,07-01-2021,No
+EMP1057,38,Male,Research & Development,Research Director,Bachelor's,85047,1,4,3,0,28,No,Travel_Rarely,4,3,24-11-2022,No
+EMP1058,51,Female,Research & Development,Laboratory Technician,Master's,64478,2,1,22,10,27,No,Travel_Rarely,5,3,21-04-2004,No
+EMP1059,37,Male,Sales,Sales Executive,High School,37316,4,3,14,10,16,No,Travel_Rarely,4,3,19-07-2012,No
+EMP1060,33,Non-binary,Sales,Sales Representative,Master's,60610,1,2,9,0,21,Yes,Travel_Rarely,4,4,22-06-2017,No
+EMP1061,51,Female,Human Resources,HR Specialist,Bachelor's,33826,2,3,12,9,16,Yes,Travel_Rarely,5,3,27-01-2014,No
+EMP1062,48,Female,Research & Development,Research Scientist,Master's,31419,1,4,10,10,21,No,Travel_Rarely,4,3,21-06-2016,Yes
+EMP1063,26,Non-binary,Research & Development,Laboratory Technician,Bachelor's,71107,1,4,0,0,18,No,Travel_Frequently,5,3,16-05-2026,No
+EMP1064,49,Male,Finance,Finance Manager,High School,67029,3,2,4,4,16,No,Travel_Rarely,2,3,13-09-2022,No
+EMP1065,51,Female,Human Resources,Recruiter,High School,66851,2,3,23,2,14,No,Travel_Frequently,1,4,01-12-2002,No
+EMP1066,36,Male,Research & Development,Research Scientist,Master's,52414,2,4,6,4,20,No,Travel_Rarely,1,3,30-03-2020,No
+EMP1067,58,Male,Research & Development,Laboratory Technician,Bachelor's,85528,4,3,18,5,23,No,Travel_Rarely,4,3,28-07-2008,No
+EMP1068,46,Male,Research & Development,Research Scientist,High School,57383,1,4,18,6,28,No,Travel_Rarely,3,3,26-04-2008,No
+EMP1069,34,Male,Sales,Manager,Master's,69281,1,2,4,3,19,No,Travel_Rarely,0,4,29-06-2022,No
+EMP1070,21,Female,Research & Development,Research Scientist,Master's,36518,4,2,0,0,4,No,Travel_Frequently,1,3,26-09-2026,No
+EMP1071,47,Female,Sales,Manager,Bachelor's,30829,3,3,17,7,18,No,Non-Travel,6,3,10-01-2009,No
+EMP1072,29,Male,Research & Development,Research Director,Bachelor's,80883,1,4,1,1,10,Yes,Travel_Frequently,5,3,02-01-2025,No
+EMP1073,51,Female,IT,IT Support,High School,105888,2,4,12,7,1,No,Travel_Frequently,5,3,24-01-2014,No
+EMP1074,42,Male,Sales,Sales Executive,Master's,81544,3,3,21,5,3,Yes,Travel_Rarely,1,3,15-07-2005,Yes
+EMP1075,39,Male,Sales,Manager,Bachelor's,44477,2,3,14,0,18,No,Travel_Rarely,0,3,23-08-2012,No
+EMP1076,27,Female,Research & Development,Research Director,Master's,31447,3,3,6,0,29,No,Travel_Rarely,2,3,04-11-2020,No
+EMP1077,49,Male,Research & Development,Laboratory Technician,Bachelor's,93693,3,2,2,2,16,No,Travel_Rarely,5,3,28-02-2024,No
+EMP1078,27,Female,Human Resources,Recruiter,Bachelor's,58474,2,2,1,1,14,No,Travel_Rarely,3,3,25-07-2025,No
+EMP1079,37,Male,Research & Development,Research Director,Bachelor's,46062,4,2,5,3,3,No,Travel_Rarely,5,3,01-01-2021,No
+EMP1080,54,Female,Finance,Financial Analyst,High School,83941,2,4,7,1,21,Yes,Travel_Frequently,3,3,10-01-2019,No
+EMP1081,57,Male,Human Resources,Recruiter,Master's,74810,4,3,5,4,2,Yes,Travel_Rarely,3,3,07-10-2021,No
+EMP1082,60,Male,Research & Development,Research Director,Bachelor's,48512,1,4,25,1,26,Yes,Travel_Rarely,4,3,28-12-2000,Yes
+EMP1083,59,Female,Finance,Financial Analyst,Bachelor's,84337,2,1,4,1,25,No,Travel_Rarely,6,4,02-10-2022,No
+EMP1084,43,Male,Sales,Sales Executive,Doctorate,72253,3,4,17,3,30,No,Travel_Rarely,3,3,31-05-2009,No
+EMP1085,29,Male,Sales,Manager,Doctorate,55101,4,3,6,0,9,Yes,Travel_Frequently,4,3,03-06-2020,Yes
+EMP1086,54,Male,Sales,Sales Executive,Master's,62941,1,4,15,8,5,No,Travel_Rarely,6,3,11-12-2010,No
+EMP1087,53,Male,Finance,Accountant,Bachelor's,50327,4,2,5,3,9,No,Travel_Frequently,2,3,28-03-2021,No
+EMP1088,60,Non-binary,Research & Development,Research Director,Bachelor's,90395,1,2,7,2,24,No,Travel_Frequently,5,3,08-01-2019,No
+EMP1089,47,Female,Sales,Sales Representative,Master's,83986,2,1,15,5,7,No,Travel_Frequently,3,3,22-04-2011,No
+EMP1090,26,Male,Research & Development,Research Director,Bachelor's,93765,2,4,2,0,27,Yes,Travel_Rarely,6,3,25-01-2024,Yes
+EMP1091,41,Female,Sales,Sales Executive,High School,69227,2,3,15,4,5,No,Travel_Frequently,3,3,18-01-2011,No
+EMP1092,38,Male,Human Resources,HR Specialist,Master's,28286,4,4,0,0,2,No,Travel_Rarely,4,3,12-01-2026,No
+EMP1093,54,Male,Research & Development,Research Director,Bachelor's,53819,3,1,1,1,7,Yes,Travel_Rarely,2,3,24-06-2025,Yes
+EMP1094,36,Female,Research & Development,Laboratory Technician,Bachelor's,58920,4,1,13,3,23,No,Travel_Rarely,4,4,08-07-2013,Yes
+EMP1095,34,Female,Research & Development,Research Scientist,Doctorate,92389,2,4,9,8,19,No,Travel_Rarely,2,3,29-11-2016,No
+EMP1096,24,Male,Human Resources,HR Specialist,Bachelor's,55537,4,1,0,0,11,No,Travel_Rarely,4,3,18-02-2026,No
+EMP1097,54,Female,Research & Development,Laboratory Technician,Bachelor's,64850,2,3,23,2,20,No,Travel_Rarely,5,4,28-12-2002,No
+EMP1098,51,Male,Sales,Sales Representative,Bachelor's,33804,3,2,0,0,20,No,Travel_Rarely,3,3,25-04-2026,Yes
+EMP1099,22,Female,Sales,Sales Executive,Bachelor's,72623,3,4,3,0,17,No,Travel_Frequently,3,4,18-12-2022,No
+EMP1100,38,Male,IT,Software Engineer,High School,63584,3,4,14,5,16,No,Travel_Rarely,2,3,07-03-2012,No
+EMP1101,40,Female,IT,Software Engineer,Master's,42809,3,4,21,9,4,No,Travel_Rarely,5,3,28-02-2005,No
+EMP1102,39,Female,Human Resources,HR Manager,Master's,79332,2,2,19,4,8,Yes,Non-Travel,4,3,23-09-2007,No
+EMP1103,57,Male,Sales,Sales Executive,Bachelor's,36404,3,3,8,0,16,Yes,Travel_Rarely,3,3,01-05-2018,No
+EMP1104,27,Male,IT,Software Engineer,Bachelor's,36379,4,3,6,6,5,Yes,Travel_Rarely,0,3,01-03-2020,No
+EMP1105,33,Female,Finance,Finance Manager,Master's,37292,2,4,3,1,15,No,Travel_Rarely,0,4,18-02-2023,No
+EMP1106,28,Male,Human Resources,HR Specialist,High School,50435,3,1,4,0,4,No,Travel_Rarely,0,4,08-12-2021,No
+EMP1107,30,Male,Research & Development,Research Scientist,Bachelor's,36688,1,4,2,1,24,No,Travel_Frequently,5,3,25-07-2024,No
+EMP1108,57,Male,Sales,Manager,Bachelor's,75559,2,2,12,3,4,No,Travel_Frequently,5,3,06-08-2014,No
+EMP1109,58,Female,Sales,Sales Representative,Master's,55746,4,1,22,10,3,Yes,Travel_Rarely,0,3,09-12-2003,No
+EMP1110,22,Male,IT,IT Support,High School,62531,3,3,1,0,20,No,Travel_Rarely,0,4,27-11-2024,No
+EMP1111,46,Male,Research & Development,Laboratory Technician,Master's,30204,1,4,2,1,7,No,Travel_Rarely,5,3,17-09-2024,No
+EMP1112,30,Male,Sales,Manager,Bachelor's,53787,3,1,3,2,11,No,Travel_Rarely,3,4,07-07-2023,No
+EMP1113,28,Male,Research & Development,Laboratory Technician,Bachelor's,39834,4,1,7,1,10,No,Travel_Frequently,2,3,12-12-2018,No
+EMP1114,32,Male,Research & Development,Research Scientist,High School,93572,1,4,7,3,7,No,Travel_Rarely,4,3,12-09-2019,No
+EMP1115,28,Female,Sales,Manager,Bachelor's,42465,1,4,5,0,23,No,Travel_Frequently,1,3,10-02-2021,No
+EMP1116,40,Male,IT,Software Engineer,Bachelor's,75364,2,1,9,6,21,No,Non-Travel,1,3,14-10-2017,Yes
+EMP1117,60,Male,Finance,Financial Analyst,Bachelor's,33266,3,4,7,6,8,No,Non-Travel,2,3,19-09-2019,No
+EMP1118,44,Male,Human Resources,HR Manager,High School,33069,2,4,15,10,21,Yes,Travel_Frequently,6,4,12-02-2011,No
+EMP1119,49,Female,Research & Development,Laboratory Technician,Bachelor's,43486,4,4,16,3,22,Yes,Travel_Frequently,5,3,18-04-2010,No
+EMP1120,40,Female,Human Resources,HR Specialist,Bachelor's,28792,4,1,19,3,17,No,Travel_Frequently,1,3,08-05-2007,No
+EMP1121,21,Male,Research & Development,Research Director,High School,77189,3,3,1,1,18,Yes,Travel_Frequently,3,3,13-01-2025,No
+EMP1122,24,Female,Human Resources,HR Specialist,Master's,77052,2,4,5,4,29,Yes,Travel_Rarely,6,3,02-08-2021,No
+EMP1123,31,Male,Sales,Sales Executive,Bachelor's,84121,1,4,10,10,14,No,Travel_Rarely,6,3,24-05-2016,No
+EMP1124,30,Female,Research & Development,Laboratory Technician,Master's,47277,4,3,0,0,12,Yes,Travel_Rarely,5,4,13-04-2026,Yes
+EMP1125,54,Male,Sales,Manager,Doctorate,72324,4,1,10,0,17,No,Travel_Rarely,0,4,27-02-2016,No
+EMP1126,54,Male,Research & Development,Research Director,High School,62764,2,1,10,2,26,No,Travel_Rarely,1,3,25-07-2016,No
+EMP1127,55,Female,Research & Development,Research Director,Bachelor's,32980,3,2,0,0,22,No,Travel_Frequently,1,3,04-04-2026,No
+EMP1128,46,Female,Sales,Sales Executive,Master's,30442,4,1,4,1,3,No,Non-Travel,1,3,12-06-2022,No
+EMP1129,43,Male,Sales,Manager,Bachelor's,57867,3,1,19,2,14,No,Travel_Rarely,1,4,13-05-2007,Yes
+EMP1130,46,Male,Research & Development,Research Director,Bachelor's,57537,1,1,9,4,23,No,Travel_Rarely,2,3,13-01-2017,No
+EMP1131,37,Female,Sales,Sales Representative,Bachelor's,25502,3,4,2,2,7,Yes,Travel_Rarely,3,3,01-07-2024,No
+EMP1132,47,Male,IT,Software Engineer,High School,114058,4,3,7,0,30,No,Travel_Rarely,2,4,25-03-2019,No
+EMP1133,52,Male,Research & Development,Research Scientist,Bachelor's,77471,4,3,7,6,25,No,Travel_Rarely,2,4,15-12-2018,Yes
+EMP1134,51,Male,Research & Development,Research Director,Doctorate,62656,2,4,4,3,26,Yes,Travel_Rarely,1,3,17-02-2022,No
+EMP1135,45,Female,Research & Development,Research Director,Doctorate,94154,3,2,2,1,3,No,Travel_Rarely,1,3,27-11-2023,No
+EMP1136,23,Female,Sales,Sales Representative,High School,83268,2,2,3,2,18,No,Travel_Frequently,6,3,24-04-2023,No
+EMP1137,49,Female,IT,Software Engineer,Master's,117785,3,1,21,1,16,No,Travel_Rarely,4,3,16-08-2005,No
+EMP1138,35,Female,Research & Development,Laboratory Technician,Bachelor's,46824,1,2,8,6,19,No,Travel_Rarely,1,3,27-11-2017,No
+EMP1139,50,Female,Finance,Financial Analyst,Master's,91900,2,1,16,2,26,Yes,Travel_Rarely,5,3,04-04-2010,No
+EMP1140,42,Male,Sales,Sales Representative,High School,55272,2,3,22,5,11,No,Travel_Rarely,5,3,30-08-2004,No
+EMP1141,56,Female,Research & Development,Research Director,Master's,77192,2,4,21,7,17,Yes,Travel_Rarely,6,3,03-08-2005,No
+EMP1142,34,Male,Research & Development,Research Director,Master's,85869,2,3,0,0,21,Yes,Travel_Frequently,1,3,18-08-2026,Yes
+EMP1143,58,Female,IT,IT Support,High School,48882,1,2,24,6,23,Yes,Travel_Rarely,4,3,27-01-2002,No
+EMP1144,54,Female,Research & Development,Laboratory Technician,High School,59136,3,3,1,0,24,No,Travel_Rarely,6,4,19-10-2025,No
+EMP1145,34,Male,Research & Development,Research Director,Master's,38378,2,4,0,0,11,No,Travel_Rarely,5,3,24-02-2026,No
+EMP1146,40,Male,Sales,Sales Representative,High School,41769,4,2,8,3,30,No,Travel_Frequently,1,4,05-05-2018,No
+EMP1147,42,Female,Research & Development,Laboratory Technician,Bachelor's,56878,1,2,17,5,1,Yes,Travel_Rarely,6,3,30-10-2009,Yes
+EMP1148,51,Female,Research & Development,Laboratory Technician,Master's,85605,3,3,2,0,15,Yes,Travel_Rarely,2,3,12-04-2024,No
+EMP1149,48,Female,Research & Development,Research Director,Bachelor's,86073,1,1,7,5,19,No,Travel_Frequently,3,4,22-02-2019,No
+EMP1150,55,Male,Sales,Manager,Bachelor's,48393,3,4,6,0,2,Yes,Travel_Rarely,3,3,03-03-2020,No
+EMP1151,35,Male,Finance,Financial Analyst,Bachelor's,54385,2,2,6,3,14,No,Travel_Rarely,5,3,14-05-2020,Yes
+EMP1152,41,Female,IT,Data Analyst,High School,80111,2,2,22,7,18,No,Travel_Rarely,0,3,27-07-2004,No
+EMP1153,38,Female,Sales,Sales Representative,Doctorate,79712,3,3,6,0,19,No,Non-Travel,3,3,24-09-2020,No
+EMP1154,57,Male,Research & Development,Laboratory Technician,Bachelor's,93474,4,1,5,5,4,No,Travel_Frequently,5,3,18-11-2021,No
+EMP1155,33,Male,Sales,Manager,Bachelor's,38605,2,1,1,0,9,Yes,Travel_Rarely,3,3,13-07-2025,No
+EMP1156,44,Male,Human Resources,HR Manager,Bachelor's,36070,4,1,5,0,8,Yes,Travel_Rarely,1,3,06-04-2021,Yes
+EMP1157,25,Male,Research & Development,Laboratory Technician,Doctorate,75940,1,2,0,0,20,No,Travel_Rarely,0,3,08-11-2026,Yes
+EMP1158,55,Female,Human Resources,Recruiter,High School,42275,2,3,14,7,10,No,Non-Travel,3,3,26-11-2011,No
+EMP1159,36,Female,Finance,Accountant,Master's,45583,2,1,7,4,18,No,Travel_Frequently,4,3,24-04-2019,No
+EMP1160,34,Female,Finance,Accountant,Master's,34112,4,2,7,5,22,Yes,Travel_Rarely,3,3,08-08-2019,No
+EMP1161,44,Male,Sales,Sales Representative,Master's,49192,1,4,21,8,24,No,Travel_Frequently,6,3,10-12-2004,Yes
+EMP1162,40,Male,IT,Software Engineer,Doctorate,68306,2,4,12,5,6,No,Travel_Rarely,4,3,18-09-2014,No
+EMP1163,54,Male,Sales,Manager,Master's,58783,2,1,4,4,28,No,Travel_Rarely,3,3,08-12-2021,No
+EMP1164,42,Non-binary,Sales,Manager,Master's,37011,4,3,9,3,5,Yes,Non-Travel,0,3,13-08-2017,No
+EMP1165,41,Non-binary,Research & Development,Laboratory Technician,High School,76433,2,1,7,4,1,No,Travel_Frequently,3,3,08-07-2019,No
+EMP1166,25,Male,Research & Development,Laboratory Technician,Master's,74202,4,3,5,0,2,Yes,Travel_Rarely,1,3,20-06-2021,No
+EMP1167,21,Female,Finance,Accountant,Bachelor's,63439,3,4,0,0,7,No,Non-Travel,5,3,23-11-2025,No
+EMP1168,36,Female,Finance,Financial Analyst,Bachelor's,44329,3,4,2,1,27,No,Travel_Rarely,1,4,22-08-2024,No
+EMP1169,60,Female,Research & Development,Laboratory Technician,Master's,62952,4,1,19,2,7,No,Travel_Rarely,6,4,06-12-2006,No
+EMP1170,57,Male,IT,Data Analyst,Doctorate,92359,1,2,11,7,21,No,Travel_Rarely,2,3,21-07-2015,Yes
+EMP1171,46,Female,Research & Development,Research Scientist,Master's,54226,2,4,2,2,13,No,Travel_Rarely,3,3,09-08-2024,No
+EMP1172,46,Male,Research & Development,Research Scientist,Bachelor's,47125,3,4,17,9,2,Yes,Travel_Frequently,1,3,07-04-2009,Yes
+EMP1173,36,Male,Sales,Sales Representative,Bachelor's,55390,1,2,3,3,14,Yes,Travel_Rarely,1,4,14-03-2023,No
+EMP1174,28,Male,IT,Data Analyst,Bachelor's,65193,1,1,8,1,1,No,Travel_Rarely,6,3,21-07-2018,No
+EMP1175,21,Female,Sales,Sales Representative,Bachelor's,49030,1,2,2,0,15,No,Travel_Rarely,1,3,04-10-2024,No
+EMP1176,34,Female,Sales,Sales Representative,Bachelor's,45931,4,3,5,5,17,Yes,Travel_Rarely,3,3,01-07-2021,No
+EMP1177,33,Female,Research & Development,Laboratory Technician,High School,49725,3,2,8,3,16,Yes,Travel_Rarely,6,3,10-05-2018,No
+EMP1178,28,Male,IT,IT Support,High School,95923,2,4,5,0,9,No,Non-Travel,4,4,08-11-2021,No
+EMP1179,31,Male,IT,Software Engineer,Master's,74120,3,4,8,2,23,Yes,Travel_Rarely,0,4,26-10-2018,No
+EMP1180,21,Male,Finance,Finance Manager,Bachelor's,63722,3,4,0,0,18,Yes,Travel_Rarely,2,3,21-12-2025,No
+EMP1181,45,Female,IT,IT Support,Master's,90512,4,1,8,7,8,No,Travel_Frequently,2,3,10-11-2018,No
+EMP1182,58,Female,IT,Data Analyst,Bachelor's,65710,4,4,4,1,14,No,Non-Travel,1,3,27-06-2022,No
+EMP1183,48,Female,Research & Development,Research Scientist,High School,36567,4,4,18,0,4,No,Travel_Rarely,1,3,21-02-2008,No
+EMP1184,38,Male,Research & Development,Laboratory Technician,High School,85420,1,2,1,1,28,No,Travel_Frequently,3,4,25-07-2025,Yes
+EMP1185,37,Male,Finance,Finance Manager,Bachelor's,35787,4,3,9,1,23,Yes,Travel_Frequently,2,3,27-05-2017,No
+EMP1186,33,Female,Human Resources,HR Specialist,Doctorate,56885,2,4,10,3,9,No,Travel_Rarely,2,3,23-10-2016,No
+EMP1187,26,Male,Research & Development,Research Scientist,Bachelor's,47278,2,4,7,0,21,No,Travel_Rarely,2,3,07-02-2019,No
+EMP1188,44,Female,Sales,Manager,Bachelor's,37829,3,3,7,4,21,No,Travel_Rarely,2,3,06-04-2019,No
+EMP1189,43,Male,Finance,Finance Manager,Master's,34853,3,1,0,0,19,Yes,Travel_Rarely,1,3,15-01-2026,Yes
+EMP1190,21,Female,Sales,Sales Executive,Doctorate,79005,2,3,2,1,2,Yes,Travel_Rarely,3,3,11-01-2024,No
+EMP1191,37,Female,IT,Software Engineer,Bachelor's,71482,4,3,0,0,27,Yes,Travel_Rarely,6,4,16-07-2026,No
+EMP1192,32,Male,Sales,Sales Representative,High School,45559,1,1,0,0,29,No,Travel_Rarely,3,3,06-11-2026,No
+EMP1193,27,Female,Sales,Sales Executive,High School,69473,1,4,8,7,30,No,Travel_Rarely,4,3,20-07-2018,No
+EMP1194,49,Female,Finance,Financial Analyst,High School,34650,1,1,22,3,30,No,Travel_Rarely,6,3,04-10-2004,No
+EMP1195,42,Female,Sales,Sales Representative,Bachelor's,58873,4,4,16,2,28,No,Travel_Rarely,4,3,15-05-2010,No
+EMP1196,46,Female,Sales,Sales Representative,Bachelor's,54676,2,3,21,1,23,No,Travel_Rarely,1,3,04-10-2005,No
+EMP1197,49,Male,Research & Development,Research Scientist,Master's,65973,2,2,1,0,2,No,Travel_Rarely,2,3,20-12-2024,No
+EMP1198,60,Male,IT,Software Engineer,Bachelor's,45534,3,1,2,1,14,Yes,Travel_Frequently,3,3,16-04-2024,No
+EMP1199,53,Male,Sales,Sales Executive,Bachelor's,82152,2,1,7,0,8,No,Travel_Rarely,3,3,23-08-2019,No
+EMP1200,45,Female,Research & Development,Research Director,Bachelor's,45500,3,3,0,0,7,No,Travel_Rarely,1,3,20-12-2025,No
+EMP1201,56,Male,Finance,Financial Analyst,Master's,78134,1,2,23,4,25,Yes,Travel_Rarely,0,3,20-02-2003,No
+EMP1202,40,Female,IT,Data Analyst,Bachelor's,98504,1,4,1,1,25,No,Non-Travel,2,4,15-06-2025,No
+EMP1203,60,Female,Research & Development,Research Scientist,Master's,52358,4,1,14,8,16,No,Travel_Rarely,6,4,02-10-2012,No
+EMP1204,51,Female,Sales,Manager,Master's,32845,2,4,22,7,23,Yes,Travel_Rarely,5,3,24-07-2004,No
+EMP1205,47,Male,Sales,Manager,Bachelor's,42800,1,4,19,9,4,No,Travel_Rarely,5,3,27-04-2007,No
+EMP1206,57,Male,Sales,Sales Representative,High School,73416,2,1,6,5,7,Yes,Travel_Rarely,1,3,17-02-2020,No
+EMP1207,41,Male,Sales,Sales Executive,Bachelor's,79389,2,3,10,7,26,Yes,Travel_Rarely,2,4,20-08-2016,No
+EMP1208,49,Male,Human Resources,Recruiter,Bachelor's,76592,2,4,14,9,14,Yes,Non-Travel,4,3,27-02-2012,Yes
+EMP1209,32,Male,Sales,Sales Representative,Master's,38578,2,2,10,1,17,No,Travel_Rarely,3,3,12-08-2016,Yes
+EMP1210,59,Male,Research & Development,Research Director,Bachelor's,69424,3,1,11,9,14,No,Travel_Frequently,2,3,26-08-2015,No
+EMP1211,45,Male,Human Resources,HR Manager,Master's,34155,1,4,7,2,7,Yes,Travel_Rarely,2,4,13-06-2019,No
+EMP1212,52,Female,Research & Development,Research Director,Bachelor's,76173,2,2,20,8,25,No,Travel_Rarely,0,3,29-09-2006,No
+EMP1213,39,Female,Sales,Manager,Bachelor's,49952,2,1,18,10,23,Yes,Non-Travel,6,3,01-07-2008,No
+EMP1214,55,Female,Finance,Financial Analyst,Bachelor's,80523,3,4,12,5,21,Yes,Travel_Rarely,6,3,17-07-2014,Yes
+EMP1215,23,Male,Human Resources,Recruiter,Bachelor's,62996,4,3,0,0,11,No,Non-Travel,0,3,11-08-2026,No
+EMP1216,25,Male,Finance,Financial Analyst,Master's,99510,4,1,3,0,20,No,Travel_Rarely,2,4,12-02-2023,No
+EMP1217,41,Male,Sales,Sales Representative,Bachelor's,54318,2,2,20,4,29,No,Travel_Rarely,3,3,28-07-2006,No
+EMP1218,50,Female,Sales,Sales Executive,Bachelor's,45492,3,1,25,4,20,No,Travel_Rarely,5,3,19-03-2001,No
+EMP1219,53,Male,IT,IT Support,Master's,79774,1,4,10,10,15,No,Travel_Rarely,6,3,06-03-2016,Yes
+EMP1220,38,Female,Research & Development,Research Scientist,High School,40585,3,1,3,3,9,Yes,Non-Travel,2,3,24-03-2023,No
+EMP1221,46,Female,Research & Development,Laboratory Technician,Master's,37264,1,4,14,6,16,Yes,Non-Travel,5,3,18-08-2012,No
+EMP1222,43,Female,Research & Development,Laboratory Technician,Bachelor's,63745,1,3,20,10,12,No,Travel_Rarely,6,3,28-01-2006,Yes
+EMP1223,59,Female,Human Resources,Recruiter,High School,70571,3,3,24,4,19,No,Travel_Frequently,5,4,02-09-2002,No
+EMP1224,47,Male,IT,IT Support,Bachelor's,80326,1,4,1,0,2,No,Travel_Rarely,2,3,12-08-2025,Yes
+EMP1225,37,Female,Research & Development,Research Scientist,Bachelor's,80825,2,4,5,5,6,No,Travel_Rarely,5,3,07-01-2021,Yes
+EMP1226,59,Male,IT,IT Support,Bachelor's,50122,1,1,12,7,24,No,Travel_Rarely,2,3,24-07-2014,No
+EMP1227,25,Male,Sales,Sales Executive,Bachelor's,51963,3,1,0,0,12,No,Non-Travel,0,3,12-03-2026,No
+EMP1228,60,Female,Research & Development,Laboratory Technician,Doctorate,69852,4,1,23,5,13,No,Travel_Rarely,5,3,12-11-2003,No
+EMP1229,27,Male,Human Resources,HR Manager,Bachelor's,44774,3,3,1,0,17,Yes,Travel_Rarely,5,3,11-04-2025,No
+EMP1230,32,Female,Sales,Sales Representative,Bachelor's,25847,4,3,9,7,14,Yes,Travel_Rarely,2,3,10-01-2017,No
+EMP1231,53,Non-binary,Sales,Manager,Bachelor's,29406,2,1,23,8,23,Yes,Travel_Rarely,3,3,14-03-2003,Yes
+EMP1232,50,Male,Research & Development,Research Director,High School,90298,1,1,17,5,8,Yes,Travel_Rarely,2,3,27-04-2009,No
+EMP1233,59,Male,IT,Software Engineer,Bachelor's,86436,1,3,19,0,23,No,Travel_Frequently,0,3,21-01-2007,No
+EMP1234,50,Male,Research & Development,Research Director,Bachelor's,47197,1,3,6,0,7,No,Travel_Rarely,6,3,06-08-2020,No
+EMP1235,46,Female,IT,Data Analyst,Bachelor's,56999,1,2,21,1,12,No,Travel_Frequently,0,3,12-07-2005,No
+EMP1236,34,Male,Finance,Financial Analyst,High School,34690,2,4,6,3,18,No,Travel_Rarely,3,4,28-10-2020,No
+EMP1237,21,Female,Research & Development,Laboratory Technician,Doctorate,91410,1,4,0,0,27,Yes,Travel_Frequently,0,3,12-03-2026,Yes
+EMP1238,25,Female,Finance,Accountant,Bachelor's,39360,3,4,2,1,7,No,Travel_Frequently,4,3,02-03-2024,No
+EMP1239,32,Female,Sales,Manager,Master's,70567,1,2,4,4,18,No,Travel_Rarely,6,3,21-02-2022,No
+EMP1240,22,Male,Sales,Manager,Bachelor's,39414,3,4,2,0,2,Yes,Travel_Frequently,4,3,22-02-2024,No
+EMP1241,41,Male,Finance,Financial Analyst,High School,54822,2,3,6,5,3,No,Travel_Frequently,4,3,07-10-2020,No
+EMP1242,52,Male,Finance,Financial Analyst,Master's,50625,3,3,12,7,24,No,Travel_Rarely,5,3,26-03-2014,No
+EMP1243,59,Male,Sales,Manager,Bachelor's,74471,3,2,11,0,22,Yes,Travel_Rarely,6,3,19-02-2015,No
+EMP1244,40,Female,Research & Development,Laboratory Technician,Master's,32132,4,4,7,2,12,No,Travel_Rarely,6,3,10-09-2019,Yes
+EMP1245,56,Male,Human Resources,HR Specialist,Bachelor's,45023,2,3,18,3,19,No,Travel_Frequently,1,3,05-06-2008,Yes
+EMP1246,60,Female,IT,IT Support,Bachelor's,58745,2,1,7,7,12,No,Travel_Rarely,3,3,25-12-2018,No
+EMP1247,55,Male,Human Resources,HR Manager,Master's,40739,3,4,19,10,9,Yes,Travel_Frequently,5,3,28-06-2007,No
+EMP1248,39,Female,Research & Development,Research Director,Bachelor's,42541,3,1,5,4,13,No,Travel_Rarely,2,3,21-02-2021,No
+EMP1249,34,Non-binary,Research & Development,Research Director,Bachelor's,89309,2,3,13,5,10,No,Travel_Frequently,4,3,15-05-2013,No
+EMP1250,60,Female,Research & Development,Research Director,Master's,54610,3,3,9,4,25,Yes,Travel_Rarely,0,3,28-03-2017,No
+EMP1251,30,Female,Human Resources,HR Manager,Master's,48583,2,3,0,0,13,No,Travel_Rarely,6,3,07-04-2026,No
+EMP1252,37,Female,IT,IT Support,Doctorate,67739,2,1,2,0,10,No,Travel_Rarely,4,3,29-03-2024,No
+EMP1253,23,Female,Research & Development,Research Director,Bachelor's,93714,2,2,4,3,17,No,Travel_Frequently,5,3,11-02-2022,No
+EMP1254,52,Female,Sales,Sales Executive,Bachelor's,45340,4,4,22,0,23,Yes,Travel_Frequently,5,4,01-01-2004,No
+EMP1255,46,Male,Sales,Sales Executive,Master's,45501,3,1,5,1,9,No,Travel_Rarely,1,3,07-08-2021,No
+EMP1256,24,Female,Finance,Financial Analyst,Bachelor's,54298,1,3,3,0,29,Yes,Travel_Rarely,3,3,19-12-2022,No
+EMP1257,29,Male,Finance,Accountant,Master's,54233,4,4,6,3,14,Yes,Travel_Rarely,6,4,07-04-2020,Yes
+EMP1258,43,Female,Sales,Sales Representative,Bachelor's,30383,3,4,3,1,20,Yes,Travel_Frequently,1,3,19-04-2023,No
+EMP1259,42,Male,Sales,Sales Executive,Bachelor's,61256,1,3,10,2,29,No,Travel_Rarely,5,3,27-07-2016,No
+EMP1260,53,Male,Research & Development,Laboratory Technician,Master's,31638,3,2,18,4,13,No,Travel_Rarely,2,3,26-06-2008,No
+EMP1261,31,Male,Sales,Sales Executive,High School,38557,3,3,12,9,6,No,Travel_Rarely,4,3,01-04-2014,No
+EMP1262,57,Male,Finance,Accountant,Bachelor's,45743,4,2,22,6,23,No,Travel_Rarely,3,3,17-07-2004,No
+EMP1263,38,Male,Research & Development,Laboratory Technician,Bachelor's,48946,2,3,1,1,1,No,Travel_Rarely,4,3,09-08-2025,No
+EMP1264,53,Male,Sales,Sales Representative,Master's,70398,3,3,6,6,14,No,Travel_Rarely,5,3,29-01-2020,No
+EMP1265,30,Female,IT,Software Engineer,Master's,85957,2,3,5,5,30,No,Travel_Frequently,2,3,24-06-2021,No
+EMP1266,22,Female,Sales,Sales Representative,Bachelor's,84448,2,1,0,0,13,No,Travel_Rarely,1,3,31-03-2026,No
+EMP1267,23,Male,Research & Development,Research Director,High School,52827,3,4,2,1,21,Yes,Non-Travel,2,3,10-11-2024,No
+EMP1268,35,Male,Sales,Manager,Doctorate,80711,4,3,0,0,16,No,Travel_Rarely,4,3,24-10-2026,Yes
+EMP1269,59,Female,Sales,Manager,High School,27694,4,4,2,2,7,No,Travel_Rarely,5,3,17-01-2024,No
+EMP1270,22,Female,Sales,Sales Representative,Bachelor's,55253,4,3,0,0,10,No,Travel_Frequently,5,3,01-10-2026,No
+EMP1271,35,Male,Sales,Sales Representative,Bachelor's,72930,3,4,5,5,16,No,Travel_Rarely,2,4,05-02-2021,No
+EMP1272,25,Male,Sales,Sales Executive,Bachelor's,56909,3,4,5,5,4,No,Travel_Rarely,6,3,29-12-2020,No
+EMP1273,58,Non-binary,Sales,Sales Representative,Master's,80998,2,4,4,1,13,No,Non-Travel,0,3,31-05-2022,Yes
+EMP1274,48,Male,Research & Development,Research Scientist,Master's,50447,4,3,25,2,13,No,Travel_Rarely,0,3,09-01-2001,No
+EMP1275,51,Male,Human Resources,HR Manager,Master's,27799,2,3,7,4,26,Yes,Travel_Rarely,0,3,21-06-2019,No
+EMP1276,49,Female,Research & Development,Research Scientist,High School,80306,2,1,1,1,4,No,Travel_Rarely,6,3,09-12-2024,No
+EMP1277,47,Male,Research & Development,Laboratory Technician,Bachelor's,34420,4,2,8,8,26,Yes,Travel_Rarely,1,4,29-08-2018,Yes
+EMP1278,51,Female,Research & Development,Research Director,Bachelor's,79709,3,2,19,6,13,No,Travel_Rarely,4,3,23-06-2007,No
+EMP1279,21,Male,IT,IT Support,High School,97340,2,4,0,0,20,Yes,Travel_Rarely,5,3,03-07-2026,Yes
+EMP1280,55,Female,IT,Software Engineer,Bachelor's,106763,4,3,1,0,17,No,Travel_Rarely,5,4,08-02-2025,No
+EMP1281,50,Male,Sales,Sales Executive,Bachelor's,53735,4,2,22,4,9,No,Travel_Frequently,6,3,11-11-2004,No
+EMP1282,50,Male,Sales,Sales Executive,High School,78730,2,1,15,7,28,Yes,Travel_Rarely,0,4,27-01-2011,Yes
+EMP1283,36,Male,Sales,Sales Executive,Bachelor's,35189,3,3,6,3,7,Yes,Travel_Frequently,2,3,14-11-2020,Yes
+EMP1284,53,Male,Sales,Manager,Master's,51060,2,2,19,3,2,No,Travel_Rarely,3,3,03-08-2007,No
+EMP1285,36,Female,Research & Development,Research Director,High School,37919,3,1,15,3,23,Yes,Non-Travel,4,4,22-04-2011,No
+EMP1286,22,Male,Research & Development,Laboratory Technician,Bachelor's,79846,4,2,1,0,19,No,Travel_Rarely,4,3,29-09-2025,No
+EMP1287,57,Female,Sales,Sales Executive,Master's,67856,3,4,14,3,27,No,Non-Travel,3,3,30-05-2012,No
+EMP1288,30,Female,Research & Development,Research Scientist,Master's,82415,4,1,0,0,14,Yes,Travel_Rarely,2,3,23-11-2025,No
+EMP1289,25,Female,Research & Development,Research Director,Master's,79682,3,2,2,2,1,Yes,Travel_Rarely,0,3,26-01-2024,No
+EMP1290,45,Female,Sales,Sales Executive,Bachelor's,43507,4,3,15,2,1,No,Travel_Rarely,3,3,14-11-2011,No
+EMP1291,30,Female,Finance,Financial Analyst,Master's,36628,2,1,2,2,13,No,Travel_Rarely,1,3,20-04-2024,No
+EMP1292,55,Male,Sales,Sales Executive,Bachelor's,80754,2,1,25,0,8,Yes,Travel_Rarely,3,3,23-04-2001,No
+EMP1293,38,Male,IT,Data Analyst,Bachelor's,76889,2,4,19,6,28,No,Travel_Frequently,5,3,02-11-2007,No
+EMP1294,21,Male,Sales,Sales Representative,High School,30660,4,3,0,0,4,No,Travel_Frequently,3,3,29-03-2026,No
+EMP1295,59,Female,IT,IT Support,Bachelor's,113800,3,1,10,5,27,No,Travel_Rarely,4,3,17-05-2016,No
+EMP1296,41,Female,IT,Data Analyst,Bachelor's,119512,1,1,4,4,7,No,Travel_Frequently,0,3,19-03-2022,No
+EMP1297,31,Female,IT,IT Support,Bachelor's,72867,1,2,6,6,4,No,Travel_Rarely,4,3,06-08-2020,No
+EMP1298,48,Male,Finance,Financial Analyst,Master's,84366,3,3,3,2,9,No,Travel_Rarely,3,3,21-08-2023,Yes
+EMP1299,42,Male,Finance,Financial Analyst,Bachelor's,34468,4,3,9,6,5,No,Travel_Rarely,0,3,28-02-2017,No
+EMP1300,22,Female,Human Resources,HR Specialist,Bachelor's,31036,2,1,2,2,13,No,Non-Travel,1,3,03-03-2024,No
+EMP1301,51,Male,Finance,Finance Manager,High School,50806,3,3,15,5,10,No,Travel_Rarely,5,3,27-09-2011,No
+EMP1302,37,Female,Sales,Sales Representative,Bachelor's,64373,4,4,11,2,16,Yes,Travel_Frequently,6,3,07-09-2015,Yes
+EMP1303,48,Female,Research & Development,Research Director,Bachelor's,38672,3,1,5,2,17,No,Non-Travel,3,3,22-04-2021,No
+EMP1304,56,Female,Research & Development,Research Scientist,Bachelor's,32221,4,1,20,2,1,Yes,Travel_Frequently,6,4,28-01-2006,No
+EMP1305,45,Female,IT,Data Analyst,Bachelor's,91845,3,4,17,5,4,Yes,Travel_Frequently,1,4,13-09-2009,No
+EMP1306,47,Male,Research & Development,Research Director,Master's,80062,3,3,19,6,5,Yes,Travel_Rarely,2,3,08-09-2007,No
+EMP1307,31,Male,Research & Development,Research Scientist,Master's,78048,4,4,6,1,6,Yes,Travel_Rarely,6,4,02-02-2020,No
+EMP1308,30,Female,Human Resources,HR Specialist,Bachelor's,69158,3,2,10,2,3,No,Travel_Frequently,1,4,14-03-2016,No
+EMP1309,37,Male,Sales,Sales Representative,Bachelor's,73171,1,2,7,6,10,No,Travel_Frequently,4,3,29-12-2018,No
+EMP1310,55,Male,Sales,Sales Representative,Master's,61144,2,1,20,4,17,No,Travel_Rarely,1,3,14-02-2006,No
+EMP1311,41,Male,Research & Development,Research Scientist,Doctorate,63761,1,1,4,0,10,Yes,Travel_Rarely,2,3,10-12-2021,No
+EMP1312,34,Male,Research & Development,Laboratory Technician,Bachelor's,85695,3,2,3,2,10,No,Travel_Rarely,3,3,15-09-2023,No
+EMP1313,52,Female,Sales,Manager,Master's,45881,1,1,13,7,15,No,Travel_Rarely,2,3,17-08-2013,No
+EMP1314,55,Male,Research & Development,Laboratory Technician,Master's,36362,3,4,14,9,17,No,Travel_Rarely,6,3,30-08-2012,No
+EMP1315,57,Female,Research & Development,Laboratory Technician,Master's,78877,2,3,19,8,10,No,Non-Travel,6,3,06-11-2007,No
+EMP1316,32,Male,Research & Development,Research Scientist,Bachelor's,47935,1,4,4,4,7,No,Travel_Rarely,3,4,11-02-2022,Yes
+EMP1317,49,Female,Research & Development,Laboratory Technician,High School,93625,1,3,22,6,13,No,Travel_Rarely,3,3,30-03-2004,No
+EMP1318,44,Male,Human Resources,Recruiter,High School,48365,3,2,8,2,1,No,Travel_Rarely,0,3,23-10-2018,No
+EMP1319,38,Female,Research & Development,Laboratory Technician,Bachelor's,85366,1,3,10,9,15,No,Travel_Rarely,1,3,12-09-2016,No
+EMP1320,36,Female,IT,IT Support,Bachelor's,38608,4,1,16,2,29,No,Travel_Rarely,0,3,17-09-2010,No
+EMP1321,25,Male,IT,Data Analyst,Bachelor's,91034,4,4,3,1,12,No,Travel_Rarely,5,4,28-06-2023,No
+EMP1322,31,Male,Research & Development,Research Scientist,Bachelor's,59134,3,3,8,7,4,Yes,Travel_Rarely,1,3,10-06-2018,No
+EMP1323,42,Female,Research & Development,Laboratory Technician,Bachelor's,60069,1,1,21,9,22,No,Non-Travel,2,3,13-08-2005,No
+EMP1324,56,Male,Research & Development,Research Scientist,Master's,47238,4,3,25,3,4,No,Travel_Rarely,5,3,23-12-2000,No
+EMP1325,55,Male,IT,Software Engineer,High School,117551,3,3,12,8,6,Yes,Travel_Rarely,4,3,08-09-2014,No
+EMP1326,28,Female,Human Resources,Recruiter,Bachelor's,47207,2,1,4,4,5,No,Travel_Rarely,4,3,01-05-2022,No
+EMP1327,48,Male,Finance,Accountant,Master's,89832,1,1,5,4,27,No,Non-Travel,0,3,16-06-2021,No
+EMP1328,24,Male,Research & Development,Laboratory Technician,Master's,57631,3,4,3,0,30,Yes,Travel_Rarely,3,3,04-07-2023,No
+EMP1329,48,Male,Human Resources,Recruiter,Doctorate,28606,4,2,23,7,18,Yes,Travel_Rarely,3,3,30-01-2003,No
+EMP1330,34,Female,Research & Development,Research Scientist,Master's,87161,1,3,7,1,19,Yes,Travel_Rarely,2,3,01-12-2018,No
+EMP1331,38,Female,Finance,Finance Manager,Master's,44587,1,1,6,5,20,No,Travel_Frequently,5,3,20-11-2020,Yes
+EMP1332,49,Male,Sales,Sales Executive,Bachelor's,41220,2,3,2,0,19,Yes,Travel_Rarely,6,3,05-06-2024,No
+EMP1333,37,Male,Human Resources,Recruiter,Bachelor's,72499,3,1,7,7,17,No,Travel_Rarely,1,3,11-10-2019,No
+EMP1334,53,Male,IT,Software Engineer,Bachelor's,110968,2,2,6,1,30,No,Travel_Rarely,2,3,17-06-2020,No
+EMP1335,42,Male,Sales,Sales Executive,Bachelor's,80005,2,3,23,4,22,No,Travel_Rarely,2,3,16-04-2003,No
+EMP1336,60,Male,Human Resources,Recruiter,Master's,49002,2,2,13,2,3,No,Non-Travel,5,4,27-06-2013,No
+EMP1337,46,Male,Sales,Sales Executive,Bachelor's,70418,1,3,3,3,12,No,Travel_Rarely,0,3,02-08-2023,No
+EMP1338,32,Male,Finance,Accountant,Bachelor's,54290,1,1,0,0,30,Yes,Travel_Rarely,6,3,31-07-2026,No
+EMP1339,52,Male,Sales,Manager,Bachelor's,69423,1,2,22,4,13,No,Travel_Rarely,5,3,09-08-2004,No
+EMP1340,37,Female,IT,IT Support,High School,77713,3,4,17,8,7,Yes,Travel_Rarely,3,3,30-07-2009,No
+EMP1341,42,Female,Sales,Manager,Bachelor's,28117,4,2,18,0,27,Yes,Travel_Rarely,4,3,12-07-2008,No
+EMP1342,26,Male,IT,Software Engineer,High School,70508,2,1,0,0,19,No,Travel_Frequently,6,3,15-03-2026,No
+EMP1343,25,Female,Finance,Accountant,Master's,63805,1,4,0,0,17,Yes,Travel_Rarely,5,3,17-10-2026,No
+EMP1344,43,Female,Research & Development,Research Scientist,Bachelor's,46729,2,4,4,2,13,No,Travel_Rarely,1,3,08-11-2022,No
+EMP1345,28,Male,Finance,Finance Manager,Master's,57463,4,3,7,7,4,No,Travel_Rarely,0,3,19-05-2019,No
+EMP1346,60,Female,Finance,Accountant,Master's,66182,1,4,19,10,12,No,Non-Travel,4,3,23-03-2007,No
+EMP1347,55,Female,IT,IT Support,Bachelor's,39224,2,4,21,2,14,No,Travel_Rarely,1,3,24-08-2005,No
+EMP1348,49,Male,Sales,Sales Representative,High School,34108,3,3,2,1,28,No,Travel_Rarely,0,3,09-09-2024,No
+EMP1349,50,Male,Research & Development,Research Director,Master's,79840,2,3,3,1,10,No,Travel_Rarely,6,3,08-04-2023,No
+EMP1350,44,Female,Sales,Sales Executive,Bachelor's,46115,2,1,23,6,5,No,Travel_Rarely,3,3,10-07-2003,No
+EMP1351,23,Female,Human Resources,Recruiter,Master's,58852,2,3,4,2,13,No,Travel_Frequently,4,3,27-02-2022,No
+EMP1352,36,Female,Sales,Sales Executive,High School,58947,2,2,13,1,30,Yes,Travel_Rarely,1,4,02-10-2013,No
+EMP1353,40,Male,Research & Development,Research Scientist,Master's,65829,3,4,2,2,15,No,Travel_Rarely,0,3,08-10-2024,No
+EMP1354,57,Male,Research & Development,Laboratory Technician,Master's,56871,3,2,1,0,12,Yes,Travel_Rarely,0,3,04-05-2025,No
+EMP1355,29,Female,Research & Development,Laboratory Technician,Bachelor's,61415,1,4,0,0,21,Yes,Travel_Rarely,2,3,01-07-2026,Yes
+EMP1356,40,Male,Research & Development,Research Director,Bachelor's,83554,1,3,15,3,20,Yes,Travel_Rarely,0,3,04-03-2011,No
+EMP1357,34,Female,Finance,Accountant,Doctorate,97623,2,3,13,9,9,No,Travel_Rarely,2,3,24-05-2013,No
+EMP1358,26,Female,Finance,Financial Analyst,Bachelor's,49457,4,4,5,4,30,No,Travel_Rarely,2,4,16-07-2021,No
+EMP1359,25,Non-binary,Research & Development,Research Scientist,Bachelor's,73515,1,2,1,0,18,No,Travel_Rarely,3,3,24-09-2025,No
+EMP1360,35,Female,Research & Development,Laboratory Technician,Bachelor's,93035,1,2,12,10,2,No,Non-Travel,4,3,26-09-2014,No
+EMP1361,24,Female,IT,Software Engineer,Bachelor's,35644,3,2,0,0,13,No,Travel_Rarely,2,3,19-02-2026,No
+EMP1362,23,Female,Sales,Sales Representative,Master's,72083,2,4,4,1,28,No,Travel_Rarely,3,3,01-09-2022,No
+EMP1363,35,Male,Sales,Sales Executive,Master's,54809,1,4,15,6,12,No,Travel_Rarely,0,4,26-05-2011,No
+EMP1364,29,Male,Sales,Sales Representative,Bachelor's,83055,1,1,7,1,18,No,Travel_Rarely,2,3,29-01-2019,No
+EMP1365,43,Non-binary,Human Resources,HR Manager,Master's,57226,3,2,21,2,19,Yes,Travel_Rarely,6,3,03-01-2005,No
+EMP1366,21,Female,Research & Development,Research Director,Bachelor's,84478,3,2,1,0,22,Yes,Travel_Rarely,6,3,16-08-2025,No
+EMP1367,33,Female,Finance,Accountant,High School,43288,3,3,7,4,27,No,Travel_Frequently,3,3,14-10-2019,No
+EMP1368,39,Male,Human Resources,Recruiter,Bachelor's,33673,2,1,6,5,5,No,Travel_Rarely,6,3,14-02-2020,No
+EMP1369,59,Female,Research & Development,Research Scientist,Doctorate,90227,3,3,23,4,16,No,Travel_Rarely,3,3,22-03-2003,No
+EMP1370,46,Male,IT,IT Support,High School,79749,4,3,18,9,17,No,Travel_Rarely,0,3,28-07-2008,No
+EMP1371,56,Male,Finance,Financial Analyst,Bachelor's,69967,2,1,4,3,5,No,Travel_Rarely,6,3,20-04-2022,No
+EMP1372,34,Female,Sales,Sales Executive,Bachelor's,35198,2,1,15,0,21,No,Travel_Rarely,2,3,18-09-2011,No
+EMP1373,38,Male,Research & Development,Research Director,Master's,44737,1,3,1,1,4,Yes,Travel_Rarely,4,3,11-03-2025,No
+EMP1374,37,Female,Research & Development,Laboratory Technician,High School,83184,3,2,11,6,14,Yes,Travel_Rarely,4,3,04-03-2015,No
+EMP1375,56,Female,Sales,Sales Representative,Bachelor's,43199,1,4,4,1,10,Yes,Travel_Rarely,2,3,05-08-2022,Yes
+EMP1376,59,Male,Sales,Sales Representative,Master's,60049,1,4,17,5,5,No,Travel_Rarely,5,3,07-06-2009,No
+EMP1377,59,Male,IT,IT Support,Bachelor's,61905,3,4,10,3,25,No,Travel_Rarely,3,3,25-07-2016,Yes
+EMP1378,51,Male,Research & Development,Research Scientist,Bachelor's,47124,1,3,11,6,8,No,Travel_Rarely,2,4,13-11-2015,No
+EMP1379,41,Male,Research & Development,Research Scientist,Bachelor's,40791,4,4,15,6,8,No,Travel_Frequently,2,3,10-10-2011,No
+EMP1380,42,Non-binary,Finance,Financial Analyst,Bachelor's,95212,2,1,18,4,26,No,Travel_Rarely,5,3,11-12-2007,No
+EMP1381,60,Non-binary,Research & Development,Research Director,Bachelor's,91104,2,2,9,2,27,No,Travel_Rarely,1,3,10-06-2017,No
+EMP1382,32,Male,IT,Data Analyst,Master's,44790,3,1,13,4,2,No,Non-Travel,0,3,02-10-2013,No
+EMP1383,34,Female,Finance,Accountant,Bachelor's,56021,3,3,7,3,9,No,Travel_Rarely,6,3,07-11-2019,No
+EMP1384,56,Male,Research & Development,Laboratory Technician,Master's,66651,2,3,4,2,22,No,Non-Travel,2,4,17-07-2022,Yes
+EMP1385,36,Male,Research & Development,Research Scientist,Doctorate,54913,4,2,0,0,24,No,Travel_Rarely,4,3,28-11-2025,No
+EMP1386,30,Female,IT,Software Engineer,Bachelor's,96288,4,2,2,0,30,No,Travel_Rarely,5,3,04-07-2024,No
+EMP1387,43,Male,Human Resources,HR Specialist,Bachelor's,40052,1,3,17,6,17,No,Travel_Frequently,5,3,26-11-2008,No
+EMP1388,34,Female,IT,Data Analyst,Master's,40002,3,1,8,2,1,No,Travel_Rarely,4,3,29-05-2018,No
+EMP1389,56,Female,Sales,Sales Executive,Bachelor's,45216,2,3,8,4,27,No,Travel_Rarely,4,3,18-02-2018,No
+EMP1390,57,Male,IT,IT Support,Master's,85817,4,3,12,1,5,No,Travel_Rarely,5,3,11-02-2014,No
+EMP1391,33,Female,Human Resources,HR Manager,Master's,35754,2,1,12,5,4,Yes,Travel_Rarely,6,3,14-11-2014,Yes
+EMP1392,42,Male,Sales,Manager,High School,73954,2,1,13,8,21,No,Travel_Rarely,0,3,22-11-2013,No
+EMP1393,60,Male,Research & Development,Laboratory Technician,Bachelor's,30796,3,2,1,1,19,No,Travel_Rarely,5,3,20-12-2024,No
+EMP1394,50,Male,Human Resources,HR Specialist,Bachelor's,29646,4,3,1,1,2,Yes,Travel_Rarely,1,3,16-12-2024,Yes
+EMP1395,29,Female,Sales,Sales Representative,Bachelor's,55530,1,2,5,4,6,No,Non-Travel,6,3,05-10-2021,Yes
+EMP1396,44,Female,Research & Development,Research Director,Bachelor's,63295,3,2,10,0,18,Yes,Non-Travel,0,3,02-04-2016,Yes
+EMP1397,45,Male,Finance,Accountant,Bachelor's,52052,2,3,22,3,8,No,Travel_Frequently,1,3,25-12-2003,No
+EMP1398,47,Male,Research & Development,Research Scientist,Master's,46806,3,1,15,7,21,No,Travel_Rarely,1,3,14-12-2010,No
+EMP1399,22,Male,Research & Development,Research Scientist,Master's,34537,3,3,3,3,13,Yes,Non-Travel,4,3,06-08-2023,No
+EMP1400,32,Male,Research & Development,Research Director,Master's,73090,4,1,8,5,18,No,Travel_Frequently,0,3,29-01-2018,No
+EMP1401,55,Female,Research & Development,Laboratory Technician,Bachelor's,54636,4,1,8,7,15,No,Non-Travel,0,3,02-04-2018,No
+EMP1402,30,Male,IT,IT Support,Bachelor's,45087,3,1,7,2,11,No,Travel_Rarely,3,3,20-12-2018,No
+EMP1403,32,Female,Finance,Accountant,Bachelor's,59189,3,2,8,1,11,No,Travel_Rarely,6,3,01-10-2018,No
+EMP1404,33,Female,Sales,Sales Executive,High School,81223,4,1,10,0,21,No,Travel_Frequently,3,3,18-04-2016,No
+EMP1405,28,Male,IT,IT Support,Master's,57205,1,4,1,1,16,No,Travel_Rarely,3,3,13-11-2025,No
+EMP1406,27,Female,IT,IT Support,Bachelor's,111051,3,2,5,3,18,No,Travel_Rarely,4,3,15-07-2021,No
+EMP1407,34,Female,Research & Development,Research Director,Bachelor's,46818,4,4,4,1,18,Yes,Travel_Frequently,3,4,18-11-2022,No
+EMP1408,55,Female,Finance,Finance Manager,Master's,44646,1,4,20,8,7,No,Non-Travel,2,4,18-06-2006,Yes
+EMP1409,21,Female,Sales,Sales Executive,Bachelor's,40638,4,4,2,2,28,No,Travel_Frequently,4,3,30-01-2024,No
+EMP1410,32,Male,IT,IT Support,High School,62477,3,4,8,3,17,No,Travel_Frequently,0,3,28-03-2018,No
+EMP1411,23,Female,Human Resources,HR Specialist,High School,32512,2,1,4,1,22,No,Travel_Frequently,1,3,30-07-2022,No
+EMP1412,43,Male,Human Resources,Recruiter,Bachelor's,57732,2,2,13,8,27,Yes,Travel_Rarely,4,4,22-06-2013,Yes
+EMP1413,31,Male,Sales,Sales Executive,Master's,45006,2,3,0,0,28,Yes,Travel_Rarely,2,3,10-07-2026,No
+EMP1414,52,Female,IT,Software Engineer,Bachelor's,96035,4,3,15,7,21,No,Travel_Rarely,0,3,03-03-2011,No
+EMP1415,44,Female,Sales,Manager,Master's,54459,4,1,20,1,24,No,Travel_Rarely,0,3,21-08-2006,No
+EMP1416,52,Male,Sales,Sales Executive,Master's,51559,4,3,2,0,15,Yes,Travel_Rarely,6,3,19-10-2024,No
+EMP1417,46,Male,Sales,Sales Executive,Master's,53259,3,4,2,1,23,No,Travel_Frequently,2,3,21-05-2024,Yes
+EMP1418,38,Male,Finance,Finance Manager,Bachelor's,42627,1,4,5,3,10,No,Travel_Rarely,0,3,24-01-2021,No
+EMP1419,55,Male,Sales,Sales Executive,High School,67772,4,2,21,1,22,Yes,Travel_Rarely,5,3,05-06-2005,Yes
+EMP1420,40,Female,IT,Software Engineer,Master's,43852,1,1,11,10,3,Yes,Travel_Rarely,3,3,11-09-2015,No
+EMP1421,58,Female,Human Resources,Recruiter,Bachelor's,64962,1,2,25,4,28,No,Travel_Rarely,3,4,11-11-2001,No
+EMP1422,60,Male,Sales,Sales Representative,Bachelor's,84985,1,2,22,4,8,No,Travel_Rarely,6,3,18-12-2003,Yes
+EMP1423,44,Female,Sales,Sales Representative,Master's,70839,4,2,14,0,20,Yes,Travel_Rarely,2,3,21-02-2012,No
+EMP1424,47,Male,Sales,Sales Representative,High School,52321,2,2,17,9,1,No,Travel_Frequently,4,3,30-09-2009,Yes
+EMP1425,31,Male,Human Resources,HR Manager,Master's,42981,1,2,4,1,5,No,Travel_Rarely,5,3,27-10-2022,Yes
+EMP1426,53,Male,Finance,Accountant,Master's,91332,1,1,2,2,30,No,Travel_Rarely,4,4,05-10-2024,No
+EMP1427,47,Male,Sales,Sales Representative,Master's,40431,2,2,10,5,26,No,Travel_Rarely,1,3,09-07-2016,No
+EMP1428,57,Female,IT,Data Analyst,Bachelor's,76001,3,2,15,9,7,No,Travel_Rarely,4,3,02-02-2011,No
+EMP1429,31,Female,Sales,Sales Representative,Master's,71252,4,1,2,0,4,No,Travel_Frequently,5,4,24-09-2024,No
+EMP1430,52,Female,Finance,Finance Manager,Bachelor's,94720,3,4,5,0,25,Yes,Travel_Frequently,0,3,28-01-2021,No
+EMP1431,39,Male,IT,IT Support,Master's,113281,3,3,0,0,30,No,Travel_Rarely,1,3,21-11-2026,No
+EMP1432,28,Female,Finance,Financial Analyst,Master's,37967,4,4,7,6,6,Yes,Travel_Frequently,4,3,27-02-2019,Yes
+EMP1433,27,Female,Human Resources,Recruiter,Master's,74506,4,3,8,7,20,No,Travel_Rarely,0,3,12-08-2018,No
+EMP1434,43,Female,Finance,Finance Manager,Bachelor's,39753,2,1,20,5,9,Yes,Travel_Rarely,6,3,11-12-2005,Yes
+EMP1435,33,Female,Sales,Sales Executive,High School,60068,4,4,5,0,23,No,Travel_Frequently,0,3,02-06-2021,No
+EMP1436,25,Male,Sales,Manager,Bachelor's,80777,3,2,4,4,13,Yes,Travel_Rarely,6,4,16-08-2022,No
+EMP1437,38,Female,Sales,Sales Representative,Bachelor's,64288,4,3,19,4,4,No,Travel_Rarely,4,3,30-08-2007,No
+EMP1438,47,Non-binary,Research & Development,Laboratory Technician,Bachelor's,91587,1,2,15,10,10,Yes,Travel_Rarely,3,3,28-01-2011,No
+EMP1439,33,Female,Finance,Finance Manager,Bachelor's,55414,1,2,4,4,17,No,Travel_Rarely,1,3,28-06-2022,No
+EMP1440,59,Male,Human Resources,HR Manager,Bachelor's,42994,4,2,8,7,24,No,Travel_Rarely,2,3,18-07-2018,No
+EMP1441,52,Female,IT,Software Engineer,Master's,62728,3,2,18,7,1,Yes,Travel_Rarely,5,4,02-03-2008,No
+EMP1442,41,Female,Sales,Sales Executive,Master's,46309,1,3,10,7,29,No,Travel_Rarely,5,3,11-05-2016,No
+EMP1443,58,Male,Finance,Finance Manager,Bachelor's,78430,4,3,21,5,20,No,Travel_Rarely,1,3,29-03-2005,No
+EMP1444,38,Male,Sales,Manager,Master's,52147,1,1,17,0,27,No,Travel_Frequently,3,3,16-06-2009,Yes
+EMP1445,26,Male,Sales,Sales Executive,Master's,69245,3,1,0,0,28,No,Travel_Rarely,6,3,29-10-2026,No
+EMP1446,22,Female,Human Resources,Recruiter,Bachelor's,48472,1,4,2,1,5,No,Travel_Frequently,1,4,19-11-2024,No
+EMP1447,58,Female,IT,Data Analyst,Bachelor's,61156,1,3,9,7,3,Yes,Travel_Rarely,4,3,09-11-2017,No
+EMP1448,59,Male,Human Resources,HR Manager,Master's,36262,4,4,13,8,24,No,Travel_Rarely,1,3,29-04-2013,No
+EMP1449,50,Female,Sales,Manager,Doctorate,58063,4,3,6,3,6,Yes,Travel_Rarely,5,3,19-05-2020,No
+EMP1450,25,Male,Human Resources,HR Specialist,Master's,74512,1,3,2,2,5,No,Travel_Frequently,1,3,23-02-2024,No
+EMP1451,32,Male,Sales,Sales Representative,Master's,76537,1,4,4,0,15,No,Travel_Rarely,2,3,31-12-2021,No
+EMP1452,22,Male,IT,Data Analyst,Doctorate,56531,3,3,0,0,28,No,Travel_Frequently,3,3,19-09-2026,Yes
+EMP1453,23,Male,Human Resources,Recruiter,Bachelor's,51792,1,2,3,1,24,No,Travel_Rarely,2,3,08-12-2022,No
+EMP1454,30,Male,Sales,Sales Representative,Bachelor's,67316,3,3,1,1,16,No,Travel_Rarely,1,3,16-12-2024,No
+EMP1455,43,Female,Sales,Sales Representative,Bachelor's,61745,4,1,9,8,6,No,Travel_Rarely,4,3,13-04-2017,No
+EMP1456,23,Female,Sales,Manager,Doctorate,29029,4,2,0,0,11,Yes,Non-Travel,0,3,12-05-2026,Yes
+EMP1457,60,Male,IT,Software Engineer,High School,85239,1,3,4,1,21,Yes,Travel_Rarely,6,3,19-09-2022,Yes
+EMP1458,39,Male,Research & Development,Research Director,Bachelor's,32518,1,1,7,1,5,No,Travel_Rarely,0,3,19-09-2019,No
+EMP1459,31,Female,Finance,Financial Analyst,Master's,39921,3,3,11,3,16,No,Travel_Rarely,2,3,18-11-2015,No
+EMP1460,41,Female,Human Resources,HR Specialist,Bachelor's,61301,1,3,21,1,1,No,Travel_Rarely,6,3,05-04-2005,No
+EMP1461,52,Male,Research & Development,Research Director,Master's,36665,3,2,9,5,10,Yes,Travel_Rarely,1,3,18-06-2017,No
+EMP1462,33,Male,Sales,Manager,Bachelor's,45340,2,1,7,5,8,No,Non-Travel,0,3,14-09-2019,No
+EMP1463,22,Male,IT,Software Engineer,Doctorate,85016,3,3,3,3,21,Yes,Non-Travel,5,4,05-10-2023,No
+EMP1464,23,Female,Research & Development,Laboratory Technician,Master's,72604,1,4,1,1,28,Yes,Travel_Rarely,0,3,29-10-2025,No
+EMP1465,55,Female,Research & Development,Research Scientist,Bachelor's,58972,4,3,24,0,5,Yes,Travel_Rarely,6,3,08-04-2002,Yes
+EMP1466,25,Male,Human Resources,Recruiter,Master's,31077,3,2,0,0,24,No,Travel_Rarely,3,4,16-03-2026,No
+EMP1467,46,Female,Human Resources,Recruiter,Bachelor's,69151,1,3,5,1,20,No,Travel_Rarely,6,3,06-04-2021,Yes
+EMP1468,36,Male,IT,Data Analyst,Bachelor's,115737,2,2,6,2,30,No,Travel_Frequently,1,3,13-10-2020,No
+EMP1469,52,Male,Sales,Sales Representative,Bachelor's,78323,1,2,0,0,28,No,Travel_Rarely,0,3,06-11-2026,Yes
+EMP1470,23,Female,Research & Development,Laboratory Technician,Master's,78653,2,2,4,1,4,No,Non-Travel,6,3,15-10-2022,No
+EMP1471,56,Female,Research & Development,Laboratory Technician,High School,56144,2,1,22,9,23,No,Travel_Frequently,5,3,26-02-2004,No
+EMP1472,48,Female,Research & Development,Research Director,Bachelor's,86957,1,4,9,1,18,No,Travel_Rarely,6,3,26-02-2017,No
+EMP1473,38,Male,Sales,Sales Executive,Master's,54290,3,3,16,0,4,No,Travel_Rarely,2,3,10-08-2010,No
+EMP1474,29,Male,Sales,Sales Executive,Bachelor's,33188,3,1,8,7,8,No,Travel_Frequently,2,3,03-11-2018,No
+EMP1475,60,Female,Sales,Sales Executive,Bachelor's,76032,1,4,20,10,28,Yes,Travel_Frequently,4,3,02-08-2006,No
+EMP1476,33,Male,Research & Development,Research Director,High School,50810,1,1,12,2,17,Yes,Travel_Rarely,3,4,02-02-2014,Yes
+EMP1477,40,Male,Research & Development,Laboratory Technician,Bachelor's,91015,1,3,12,3,11,No,Non-Travel,1,3,03-10-2014,No
+EMP1478,36,Male,Human Resources,Recruiter,Master's,45890,3,1,1,1,10,No,Travel_Rarely,2,3,04-02-2025,No
+EMP1479,30,Male,Human Resources,HR Manager,High School,72947,2,2,11,5,26,No,Travel_Frequently,4,4,08-06-2015,No
+EMP1480,37,Female,Research & Development,Research Scientist,Bachelor's,64916,1,3,11,10,9,No,Travel_Frequently,0,3,04-10-2015,Yes
+EMP1481,27,Female,Research & Development,Laboratory Technician,Master's,60380,1,4,8,3,5,Yes,Non-Travel,2,3,18-12-2017,No
+EMP1482,21,Male,Sales,Sales Executive,High School,42812,4,4,2,0,18,No,Travel_Rarely,2,3,16-05-2024,No
+EMP1483,32,Female,Research & Development,Research Director,Master's,84320,2,4,2,1,30,No,Travel_Rarely,0,3,21-03-2024,Yes
+EMP1484,25,Male,Research & Development,Research Director,Bachelor's,33940,3,1,2,1,6,No,Travel_Rarely,0,3,17-10-2024,No
+EMP1485,37,Female,Sales,Manager,Master's,53132,2,1,3,2,8,Yes,Travel_Rarely,3,3,10-07-2023,No
+EMP1486,55,Female,Research & Development,Laboratory Technician,Master's,53977,1,4,1,1,15,No,Travel_Rarely,0,3,05-04-2025,No
+EMP1487,27,Female,Research & Development,Research Scientist,Master's,65320,2,4,8,8,6,No,Travel_Rarely,2,3,02-04-2018,No
+EMP1488,21,Female,Sales,Sales Executive,Bachelor's,40272,1,2,2,2,20,No,Non-Travel,3,3,30-10-2024,No
+EMP1489,25,Female,Research & Development,Laboratory Technician,Bachelor's,73198,3,1,6,1,8,No,Travel_Rarely,6,3,16-04-2020,No
+EMP1490,41,Female,Research & Development,Laboratory Technician,Master's,55084,2,3,20,3,4,No,Travel_Rarely,0,3,17-12-2005,No
+EMP1491,31,Male,Human Resources,Recruiter,Bachelor's,36159,2,1,8,6,8,No,Travel_Rarely,3,3,09-02-2018,No
+EMP1492,40,Female,Human Resources,Recruiter,Bachelor's,36635,1,1,11,4,28,No,Travel_Rarely,0,3,10-09-2015,No
+EMP1493,22,Female,Human Resources,HR Specialist,High School,63611,4,4,3,1,29,No,Travel_Frequently,3,3,24-12-2022,No
+EMP1494,34,Female,Research & Development,Research Scientist,Doctorate,47023,1,2,8,1,16,No,Travel_Rarely,3,3,19-03-2018,Yes
+EMP1495,37,Female,Finance,Accountant,Master's,52893,3,1,12,2,13,No,Travel_Rarely,5,3,04-11-2014,No
+EMP1496,38,Female,Research & Development,Laboratory Technician,Bachelor's,70751,4,3,4,3,25,No,Travel_Rarely,3,4,07-10-2022,No
+EMP1497,43,Male,Research & Development,Research Scientist,Master's,51435,3,2,18,9,6,No,Non-Travel,6,3,25-12-2007,No
+EMP1498,52,Female,Human Resources,Recruiter,Bachelor's,46960,3,3,21,8,20,No,Travel_Rarely,0,3,11-09-2005,No
+EMP1499,39,Male,Research & Development,Research Director,Bachelor's,45891,4,4,14,3,21,No,Non-Travel,0,3,20-10-2012,No
+EMP1500,54,Male,Research & Development,Laboratory Technician,Bachelor's,52449,1,1,12,1,22,No,Travel_Rarely,0,3,13-06-2014,No
