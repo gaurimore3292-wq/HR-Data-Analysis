@@ -15,7 +15,7 @@ SELECT OverTime, COUNT(*) AS OverTime_Employees FROM dbo.HR_Data_Analysis_Practi
 SELECT OverTime , COUNT(*) AS OverTime_Attrition FROM dbo.HR_Data_Analysis_Practice_Dataset WHERE Attrition = 1 GROUP BY OverTime;
 SELECT JobSatisfaction,COUNT(*) AS Job_satisfaction_Employee FROM dbo.HR_Data_Analysis_Practice_Dataset GROUP BY JobSatisfaction;
 SELECT YearsAtCompany , COUNT(*) AS Experienced_Employees FROM dbo.HR_Data_Analysis_Practice_Dataset GROUP BY YearsAtCompany ORDER BY YearsAtCompany;
-SELECT COUNT(*) AS ExperiencedEmployee FROM HR_Data_Analysis_Practice_Dataset  WHERE YearsAtCompany >= 5;
-SELECT Department, COUNT(*) AS No_Attrition_Employees FROM HR_Data_Analysis_Practice_Dataset WHERE Attrition = 0 GROUP BY Department;
-SELECT Department, AVG(MonthlyIncome_INR) AS HighAverageSalary FROM HR_Data_Analysis_Practice_Dataset GROUP BY Department ORDER BY HighAverageSalary DESC;
-SELECT TOP 1 Department, COUNT(*) AS HighAttrition FROM HR_Data_Analysis_Practice_Dataset WHERE Attrition = 1 GROUP BY Department ORDER BY COUNT(*) DESC;
+SELECT COUNT(*) AS ExperiencedEmployee FROM dob.HR_Data_Analysis_Practice_Dataset  WHERE YearsAtCompany >= 5;
+SELECT Department, COUNT(*) AS No_Attrition_Employees FROM dob.HR_Data_Analysis_Practice_Dataset WHERE Attrition = 0 GROUP BY Department;
+SELECT Department, AVG(MonthlyIncome_INR) AS HighAverageSalary FROM dob.HR_Data_Analysis_Practice_Dataset GROUP BY Department ORDER BY HighAverageSalary DESC;
+SELECT TOP 1 Department, COUNT(*) AS HighAttrition FROM dob.HR_Data_Analysis_Practice_Dataset WHERE Attrition = 1 GROUP BY Department ORDER BY COUNT(*) DESC;
